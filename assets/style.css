@@ -1,0 +1,12 @@
+body { background: #f4f6f9; }
+.gp-nav { background: #1f4e79; }
+.gp-title { color: #1f4e79; }
+.table-sm td, .table-sm th { vertical-align: middle; }
+.num { text-align: right; white-space: nowrap; }
+.card .card-header { background: #e8eef5; font-weight: 600; }
+.badge-anulado { background: #6c757d; }
+tr.anulado td { color: #8a8a8a; text-decoration: line-through; }
+tr.anulado td.sin-tachar { text-decoration: none; }
+.kpi { font-size: 1.6rem; font-weight: 600; }
+.kpi-ingreso { color: #1a7f37; } .kpi-gasto { color: #b42318; } .kpi-saldo { color: #1f4e79; }
+@media print { .gp-nav, .no-print, footer { display: none !important; } body { background: #fff; } }
