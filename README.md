@@ -15,7 +15,7 @@ Proyecto final del curso ISB-32 Programación Avanzada, UISIL. Autora: Dayana Mu
 | 2 | Categorías, movimientos (registrar, filtrar, modificar, anular) y resumen por período | Listo |
 | 3 | Planilla: empleados, historial de salarios, pagos y vacaciones | Listo |
 | 4 | Cálculos laborales: aguinaldo, vacaciones, preaviso, cesantía y liquidación | Listo |
-| 5 | Exportación a Excel y PDF, bitácora de cambios | Pendiente |
+| 5 | Exportación a Excel y PDF, bitácora de cambios | Listo |
 | 6 | Pruebas finales y manual de usuario | Pendiente |
 
 ## Tecnologías
