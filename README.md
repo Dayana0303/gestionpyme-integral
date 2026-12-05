@@ -16,7 +16,7 @@ Proyecto final del curso ISB-32 Programación Avanzada, UISIL. Autora: Dayana Mu
 | 3 | Planilla: empleados, historial de salarios, pagos y vacaciones | Listo |
 | 4 | Cálculos laborales: aguinaldo, vacaciones, preaviso, cesantía y liquidación | Listo |
 | 5 | Exportación a Excel y PDF, bitácora de cambios | Listo |
-| 6 | Pruebas finales y manual de usuario | Pendiente |
+| 6 | Pruebas finales y manual de usuario | Listo |
 
 ## Tecnologías
 
@@ -35,6 +35,13 @@ Bootstrap 5.3 (incluido en `assets/vendor`, no necesita internet).
 
 Con la configuración por defecto de XAMPP (usuario `root` sin contraseña) no hay nada más que cambiar.
 Para otro servidor, edite `app/config.php`.
+
+## Solución de problemas
+
+- **"Falta la extensión zip de PHP" al exportar a Excel:** abra `C:\xampp\php\php.ini`, busque `;extension=zip`, quite el punto y coma
+  para que quede `extension=zip`, guarde, y en el Panel de XAMPP detenga e inicie Apache de nuevo.
+- **Importar `sql/schema.sql`:** hágalo en phpMyAdmin o en el Shell de XAMPP, no en SQL Server Management Studio.
+- **Pruebas del motor de cálculo:** `C:\xampp\php\php.exe tests\test_calculos.php` debe terminar con «33 de 33 pruebas correctas».
 
 ## Roles
 
